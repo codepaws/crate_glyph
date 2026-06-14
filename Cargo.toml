@@ -1,0 +1,11 @@
+[package]
+name = "glyph"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency glyph-provider contract: Point, Glyph, FontMetrics, and the GlyphProvider trait. Domain-blind seam between a font (provider) and any text/graphics consumer."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+
+[dependencies]
+
+[dev-dependencies]
